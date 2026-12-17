@@ -1,0 +1,36 @@
+# Python and local settings
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+~$*
+Thumbs.db
+.DS_Store
+
+# Local development archive
+/sim/
+/tools/
+/presentation/
+/output/
+
+# Runtime data
+/runs/
+/opticflow-runs/
+*.tlog*
+*.BIN
+*.avi
+*.log
+*.npz
+eeprom.bin
+mav.parm

@@ -1,0 +1,30 @@
+{
+  "width": 640,
+  "height": 480,
+  "horizontal_fov_rad": 1.09,
+  "fx_px": 527.8379324754401,
+  "fy_px": 527.8379324754401,
+  "cx_px": 319.5,
+  "cy_px": 239.5,
+  "update_rate_hz": 30,
+  "mount": "fixed to body, optical axis downward; image top is body forward; image right is body right",
+  "camera_offset_body_flu_m": [
+    0,
+    0,
+    -0.05
+  ],
+  "world_size_m": 40,
+  "raw_image_topic": "/opticflow/camera/image",
+  "flow_sensors": {
+    "imu_topic": "/opticflow/imu",
+    "imu_rate_hz": 1000,
+    "imu_frame": "body FLU",
+    "gyro_noise_std_rad_s": 0.002,
+    "accel_noise_std_m_s2": 0.02,
+    "range_topic": "/opticflow/range",
+    "range_rate_hz": 50,
+    "range_min_m": 0.1,
+    "range_max_m": 20,
+    "range_noise_std_m": 0.01
+  }
+}
